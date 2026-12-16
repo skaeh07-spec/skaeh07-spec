@@ -12,7 +12,7 @@ I build mobile games and small web apps that people around me actually use, from
 
 | Project | What it is | Tech |
 | --- | --- | --- |
-| [**Meokgil (먹길)**](https://github.com/skaeh07-spec/meokgil) · [App Store](https://apps.apple.com/app/id6834088536) · [play in browser](https://skaeh07-spec.github.io/meokgil/play/) | Ink-wash isometric puzzle game, live on the App Store: 40 hand-made chapters plus a seeded endless mode | JavaScript, Three.js, Capacitor, Swift (GameKit, WidgetKit) |
+| [**Meokgil (먹길)**](https://github.com/skaeh07-spec/meokgil) · [App Store](https://apps.apple.com/app/id6834088536) · [play in browser](https://skaeh07-spec.github.io/meokgil/play/) | Ink-wash isometric puzzle game, live on the App Store: 30 hand-made chapters plus a seeded endless mode | JavaScript, Three.js, Capacitor, Swift (GameKit, WidgetKit) |
 | [**Eodiya (어디야?)**](https://github.com/skaeh07-spec/eodiya) · [demo](https://skaeh07-spec.github.io/eodiya/?demo) | Friend timetable app: see who is in class, where, and when everyone is free | JavaScript, Firebase, PWA |
 | [**HammerForge**](https://github.com/skaeh07-spec/HammerForge) | Pixel-art iOS game: time hammer strikes to forge weapons, then lead a four-hero party through waves and bosses | Unity, C#, iOS native plugins, Game Center, AdMob |
 | [**Christmas Manitto**](https://github.com/skaeh07-spec/manitto) · [live](https://skaeh07-spec.github.io/manitto/) | Secret Santa web app with a secret draw, daily questions, and gift voting | JavaScript, Firestore |
