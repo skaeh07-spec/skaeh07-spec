@@ -16,6 +16,7 @@ I build mobile games and small web apps that people around me actually use, from
 | [**Eodiya (어디야?)**](https://github.com/skaeh07-spec/eodiya) · [demo](https://skaeh07-spec.github.io/eodiya/?demo) | Friend timetable app: see who is in class, where, and when everyone is free | JavaScript, Firebase, PWA |
 | [**HammerForge**](https://github.com/skaeh07-spec/HammerForge) · [App Store](https://apps.apple.com/ca/app/id6845371894) | Pixel-art iOS game: time hammer strikes to forge weapons, then lead a four-hero party through waves and bosses | Unity, C#, iOS native plugins, Game Center, AdMob |
 | [**Christmas Manitto**](https://github.com/skaeh07-spec/manitto) · [live](https://skaeh07-spec.github.io/manitto/) | Secret Santa web app with a secret draw, daily questions, and gift voting | JavaScript, Firestore |
+| [**my-vpn**](https://github.com/skaeh07-spec/my-vpn) | Personal WireGuard VPN on a cloud server in Seoul: one-script setup, plus one-line commands to add or revoke devices | Bash, Linux, WireGuard |
 
 ### Tools
 
